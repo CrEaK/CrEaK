@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="219" viewBox="0 0 400 195" fill="none" role="img" aria-labelledby="title desc">
+<title id="title">Weekly rhythm</title>
+<desc id="desc">Contributions per weekday over the last 12 months (311 in total): Mon 59, Tue 35, Wed 36, Thu 65, Fri 83, Sat 25, Sun 8. Busiest: Fri. Quietest: Sun. On weekdays: 89%.</desc>
+<style>
+  text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc; }
+  .label { font-size: 14px; }
+  .value { font-size: 14px; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .small { font-size: 12px; }
+  .col { font-size: 11px; fill: #7d8590; letter-spacing: 0.04em; }
+  .secondary { fill: #9198a1; }
+  .muted { fill: #7d8590; }
+  .icon { fill: #9198a1; }
+  .fade { animation: fade 0.45s ease-out both; }
+  .grow { transform-box: fill-box; transform-origin: left center; animation: grow 0.9s cubic-bezier(.2,.7,.2,1) 0.15s both; }
+  .ring { animation: ring 1.2s cubic-bezier(.2,.7,.2,1) 0.2s both; }
+  .pop { transform-box: fill-box; transform-origin: center; animation: pop 0.4s ease-out 0.5s both; }
+  @keyframes fade { from { opacity: 0; transform: translateY(4px); } }
+  @keyframes grow { from { transform: scaleX(0); } }
+  @keyframes pop { from { opacity: 0; transform: scale(0.6); } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  .rise { transform-box: fill-box; transform-origin: bottom; animation: rise 0.7s cubic-bezier(.2,.7,.2,1) both; }
+  @keyframes rise { from { transform: scaleY(0); } }
+</style>
+<rect x="0.5" y="0.5" width="399" height="194" rx="6" fill="none" stroke="none"/>
+<text x="20" y="28" class="col">WEEKLY RHYTHM</text>
+<line x1="20" y1="166.5" x2="240" y2="166.5" stroke="#3d444d"/>
+<path class="rise" style="animation-delay: 200ms" d="M26.714285714285715 166V90.3855421686747Q26.714285714285715 86.3855421686747 30.714285714285715 86.3855421686747H40.714285714285715Q44.714285714285715 86.3855421686747 44.714285714285715 90.3855421686747V166Z" fill="#d98a00"/><text x="35.714285714285715" y="184" text-anchor="middle" class="small secondary">Mon</text>
+<path class="rise" style="animation-delay: 260ms" d="M58.142857142857146 166V122.7710843373494Q58.142857142857146 118.7710843373494 62.142857142857146 118.7710843373494H72.14285714285714Q76.14285714285714 118.7710843373494 76.14285714285714 122.7710843373494V166Z" fill="#8f5200"/><text x="67.14285714285714" y="184" text-anchor="middle" class="small secondary">Tue</text>
+<path class="rise" style="animation-delay: 320ms" d="M89.57142857142857 166V121.42168674698794Q89.57142857142857 117.42168674698794 93.57142857142857 117.42168674698794H103.57142857142857Q107.57142857142857 117.42168674698794 107.57142857142857 121.42168674698794V166Z" fill="#8f5200"/><text x="98.57142857142857" y="184" text-anchor="middle" class="small secondary">Wed</text>
+<path class="rise" style="animation-delay: 380ms" d="M120.99999999999999 166V82.28915662650603Q120.99999999999999 78.28915662650603 124.99999999999999 78.28915662650603H135Q139 78.28915662650603 139 82.28915662650603V166Z" fill="#ffab1a"/><text x="130" y="184" text-anchor="middle" class="small secondary">Thu</text>
+<path class="rise" style="animation-delay: 440ms" d="M152.42857142857144 166V58Q152.42857142857144 54 156.42857142857144 54H166.42857142857144Q170.42857142857144 54 170.42857142857144 58V166Z" fill="#ffab1a"/><text x="161.42857142857144" y="184" text-anchor="middle" class="small secondary">Fri</text>
+<path class="rise" style="animation-delay: 500ms" d="M183.85714285714286 166V136.26506024096386Q183.85714285714286 132.26506024096386 187.85714285714286 132.26506024096386H197.85714285714286Q201.85714285714286 132.26506024096386 201.85714285714286 136.26506024096386V166Z" fill="#8f5200"/><text x="192.85714285714286" y="184" text-anchor="middle" class="small secondary">Sat</text>
+<path class="rise" style="animation-delay: 560ms" d="M215.28571428571428 166V159.20481927710844Q215.28571428571428 155.20481927710844 219.28571428571428 155.20481927710844H229.28571428571428Q233.28571428571428 155.20481927710844 233.28571428571428 159.20481927710844V166Z" fill="#5c3300"/><text x="224.28571428571428" y="184" text-anchor="middle" class="small secondary">Sun</text>
+<g transform="translate(258 46)"><g class="fade" style="animation-delay: 470ms"><text y="11" class="small secondary">Busiest day · 83</text><text y="34" style="font-size: 20px; font-weight: 700;">Friday</text></g></g>
+<g transform="translate(258 92)"><g class="fade" style="animation-delay: 560ms"><text y="11" class="small secondary">Quietest day · 8</text><text y="34" style="font-size: 20px; font-weight: 700;">Sunday</text></g></g>
+<g transform="translate(258 138)"><g class="fade" style="animation-delay: 650ms"><text y="11" class="small secondary">On weekdays</text><text y="34" style="font-size: 20px; font-weight: 700;">89%</text></g></g>
+</svg>
